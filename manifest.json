@@ -1,0 +1,9 @@
+{
+  "id": "diff-java-helper",
+  "name": "Diff Highlight",
+  "version": "1.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "支持 ```diff-语言 语法，任意语言代码块中显示 diff 红绿底色 + 对应语法高亮（如 diff-java, diff-c, diff-html 等）",
+  "author": "opencode",
+  "isDesktopOnly": false
+}

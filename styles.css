@@ -1,0 +1,45 @@
+/* Diff Highlight - 通用着色 */
+pre.dh-processed code .token.inserted,
+pre code[class*="language-diff-"] .token.inserted {
+  background-color: rgba(0, 200, 83, 0.15);
+  border-left: 3px solid #2ea043;
+  display: block;
+  margin: 0 calc(-1em - 3px);
+  padding: 0 1em;
+}
+
+pre.dh-processed code .token.deleted,
+pre code[class*="language-diff-"] .token.deleted {
+  background-color: rgba(255, 82, 82, 0.15);
+  border-left: 3px solid #da3633;
+  display: block;
+  margin: 0 calc(-1em - 3px);
+  padding: 0 1em;
+}
+
+/* 原生 ```diff 块 */
+.markdown-preview-view pre code.language-diff .token.inserted {
+  background-color: rgba(0, 200, 83, 0.15);
+  border-left: 3px solid #2ea043;
+  display: block;
+  margin: 0 -1em;
+  padding: 0 1em;
+}
+
+.markdown-preview-view pre code.language-diff .token.deleted {
+  background-color: rgba(255, 82, 82, 0.15);
+  border-left: 3px solid #da3633;
+  display: block;
+  margin: 0 -1em;
+  padding: 0 1em;
+}
+
+/* 亮色主题微调 */
+.theme-light pre.dh-processed code .token.inserted,
+.theme-light pre code[class*="language-diff-"] .token.inserted {
+  background-color: rgba(0, 180, 70, 0.12);
+}
+.theme-light pre.dh-processed code .token.deleted,
+.theme-light pre code[class*="language-diff-"] .token.deleted {
+  background-color: rgba(220, 50, 50, 0.12);
+}
